@@ -1,0 +1,4 @@
+step,episode,length,return,success,end,max_x
+110,1,110,-10.874,0,death,2899
+235,2,125,-1.0,0,limit,2391
+360,3,125,-1.0,0,limit,1731
