@@ -1,0 +1,5 @@
+episode,start_x,steps,return,success,end,max_x,shooting_calls,shooting_steps,idle_interventions
+1,42,1000,-1.0,0,limit,2466,0,0,0
+2,44,444,99.556,1,goal,3772,0,0,0
+3,46,1000,-1.0,0,limit,2841,0,0,0
+4,48,346,-10.346,0,death,3013,0,0,0
